@@ -16,38 +16,38 @@ def get_env_int(name, default):
 
 # 数据库配置
 DB_CONFIG = {
-    'host': get_env('YQ_DB_HOST', '172.16.150.100'),
+    'host': get_env('YQ_DB_HOST', ''),
     'port': get_env_int('YQ_DB_PORT', 3306),
     'user': get_env('YQ_DB_USER', 'root'),
-    'password': get_env('YQ_DB_PASSWORD', 'MySql@2026'),
+    'password': get_env('YQ_DB_PASSWORD', ''),
     'database': get_env('YQ_DB_NAME', 'YQ'),
     'charset': get_env('YQ_DB_CHARSET', 'utf8mb4'),
 }
 
 # Dify 第一个工作流配置（舆情分析）
 DIFY_CONFIG = {
-    'base_url': get_env('YQ_DIFY_BASE_URL', 'http://172.16.150.100:8004/v1'),
-    'api_key': get_env('YQ_DIFY_API_KEY', 'app-JcGoDJLLzA328pT0Am9tX7Ml'),
-    'workflow_id': get_env('YQ_DIFY_WORKFLOW_ID', '54e2608d-da97-435f-8f4a-8a169813444d'),
+    'base_url': get_env('YQ_DIFY_BASE_URL', ''),
+    'api_key': get_env('YQ_DIFY_API_KEY', ''),
+    'workflow_id': get_env('YQ_DIFY_WORKFLOW_ID', ''),
     'timeout': get_env_int('YQ_DIFY_TIMEOUT', 360),
     'user': get_env('YQ_DIFY_USER', 'yq_agent'),
 }
 
 # Dify 第二个工作流配置（生成 Word 文档）
 DIFY_DOC_CONFIG = {
-    'base_url': get_env('YQ_DIFY_DOC_BASE_URL', 'http://172.16.150.100:8004/v1'),
-    'api_key': get_env('YQ_DIFY_DOC_API_KEY', 'app-J7CtvDRWOibSCrK58U7ZStHF'),
+    'base_url': get_env('YQ_DIFY_DOC_BASE_URL', ''),
+    'api_key': get_env('YQ_DIFY_DOC_API_KEY', ''),
     'timeout': get_env_int('YQ_DIFY_DOC_TIMEOUT', 360),
     'user': get_env('YQ_DIFY_USER', 'yq_agent'),
 }
 
 # SSH 服务器配置（用于上传生成的文档）
 SSH_CONFIG = {
-    'host': get_env('YQ_SSH_HOST', '172.16.150.100'),
+    'host': get_env('YQ_SSH_HOST', ''),
     'port': get_env_int('YQ_SSH_PORT', 22),
     'username': get_env('YQ_SSH_USERNAME', 'root'),
-    'password': get_env('YQ_SSH_PASSWORD', 'Data202512@.com'),
-    'remote_dir': get_env('YQ_SSH_REMOTE_DIR', '/root/文档/舆情信息/'),
+    'password': get_env('YQ_SSH_PASSWORD', ''),
+    'remote_dir': get_env('YQ_SSH_REMOTE_DIR', ''),
 }
 
 # 日志配置
